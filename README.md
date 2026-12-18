@@ -11,11 +11,6 @@ A beginner-friendly full-stack task and project management application built wit
 - React frontend with responsive layout
 - JPA persistence using MySQL
 
-## Requirements
-- JDK 21
-- Maven 3.9+ (or use the Maven wrapper if you add one)
-- Node.js 20+
-- MySQL 8+
 
 ## 1. Create the database
 Start MySQL and run:
@@ -56,29 +51,4 @@ Frontend: http://localhost:5173
 | PATCH | `/api/tasks/{id}/status` | Update task status |
 | DELETE | `/api/tasks/{id}` | Delete task |
 
-## Example API requests
 
-Create a user:
-```json
-{"name":"Alex Morgan","email":"alex@example.com","role":"MANAGER"}
-```
-
-Create a project:
-```json
-{"name":"Website Redesign","description":"Refresh company website","managerId":1}
-```
-
-Create a task:
-```json
-{"title":"Build login page","description":"Create the login UI","projectId":1,"assigneeId":1,"priority":"HIGH","status":"TODO","dueDate":"2027-01-15"}
-```
-
-## Important limitations
-This is a working MVP/starter, not a production-ready distributed system. It currently has no authentication/authorization, project membership enforcement, Redis, real-time messaging, or production deployment configuration. Do not expose it publicly with real user data. Add Spring Security, password hashing, authorization, validation/error handling and tests before production use.
-
-## Suggested next milestones
-1. Add Spring Security and JWT authentication.
-2. Add project membership and permission checks.
-3. Add comments and activity logs.
-4. Add Redis caching and event-driven notifications.
-5. Add unit/integration tests and CI workflow.
